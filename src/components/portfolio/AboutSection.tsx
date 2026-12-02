@@ -20,7 +20,7 @@ export function AboutSection() {
         x={-80}
         y={0}
         duration={0.9}
-        className="pointer-events-none absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] w-[120px] sm:w-[160px] md:w-[210px]"
+        className="pointer-events-none absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] w-30 sm:w-40 md:w-52.5"
       >
         <img src={`${BASE}/moon_icon.11395d36.png`} alt="" className="w-full" />
       </FadeIn>
@@ -29,7 +29,7 @@ export function AboutSection() {
         x={-80}
         y={0}
         duration={0.9}
-        className="pointer-events-none absolute bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%] w-[100px] sm:w-[140px] md:w-[180px]"
+        className="pointer-events-none absolute bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%] w-25 sm:w-35 md:w-45"
       >
         <img src={`${BASE}/p59_1.4659672e.png`} alt="" className="w-full" />
       </FadeIn>
@@ -38,7 +38,7 @@ export function AboutSection() {
         x={80}
         y={0}
         duration={0.9}
-        className="pointer-events-none absolute top-[4%] right-[1%] sm:right-[2%] md:right-[4%] w-[120px] sm:w-[160px] md:w-[210px]"
+        className="pointer-events-none absolute top-[4%] right-[1%] sm:right-[2%] md:right-[4%] w-30 sm:w-40 md:w-52.5"
       >
         <img src={`${BASE}/lego_icon-1.703bb594.png`} alt="" className="w-full" />
       </FadeIn>
@@ -47,7 +47,7 @@ export function AboutSection() {
         x={80}
         y={0}
         duration={0.9}
-        className="pointer-events-none absolute bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%] w-[130px] sm:w-[170px] md:w-[220px]"
+        className="pointer-events-none absolute bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%] w-32.5 sm:w-42.5 md:w-55"
       >
         <img src={`${BASE}/Group_134-1.2e04f3ce.png`} alt="" className="w-full" />
       </FadeIn>
@@ -66,7 +66,7 @@ export function AboutSection() {
 
           <AnimatedText
             text={ABOUT_TEXT}
-            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[560px]"
+            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-140"
             style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
           />
         </div>
