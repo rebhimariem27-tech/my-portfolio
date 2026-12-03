@@ -48,7 +48,10 @@ function ProjectCard({
               </h3>
             </div>
           </div>
-          <ProjectLinkButton href={project.href} label={UI.viewProject} />
+          <ProjectLinkButton
+            {...(project.href !== undefined ? { href: project.href } : {})}
+            label={UI.viewProject}
+          />
         </div>
 
         <div className="mt-6 grid gap-6 md:mt-8 md:grid-cols-[1.6fr_1fr] md:gap-10">
@@ -74,18 +77,17 @@ function ProjectCard({
 
           <div className="flex flex-col justify-between gap-6">
             {project.video && (
-              <div className="aspect-video w-full overflow-hidden rounded-2xl border border-[#D7E2EA]/25 bg-[#1A1A1A]">
+              <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-black">
                 <video
-                  src={project.video}
-                  poster={project.poster}
-                  autoPlay
-                  loop
-                  muted
                   controls
                   playsInline
                   preload="metadata"
-                  className="h-full w-full object-cover"
-                />
+                  poster={project.poster}
+                  className="absolute inset-0 block w-full h-full object-contain"
+                >
+                  <source src={project.video} type="video/mp4" />
+                  Your browser does not support HTML video.
+                </video>
               </div>
             )}
             {project.metric && (

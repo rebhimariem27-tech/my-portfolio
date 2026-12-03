@@ -54,7 +54,7 @@ export const SKILLS = [
     number: "04",
     name: "Machine Learning & Deep Learning",
     description:
-      "PyTorch et TensorFlow, apprentissage par renforcement (MC, TD, Q-Learning, DQN), Transformers, LightGBM avec explicabilité SHAP, détection de dérive et traitement du signal EEG.",
+      "PyTorch et TensorFlow, apprentissage par renforcement (MC, TD, Q-Learning, DQN),Yamnet,RNNs, Transformers, LightGBM avec explicabilité SHAP, détection de dérive et traitement du signal EEG.",
   },
   {
     number: "05",

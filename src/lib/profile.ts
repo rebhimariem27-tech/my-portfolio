@@ -86,7 +86,7 @@ export const SKILLS = [
     number: "04",
     name: "Machine Learning & Deep Learning",
     description:
-      "PyTorch and TensorFlow, reinforcement learning (MC, TD, Q-Learning, DQN), Transformers, LightGBM with SHAP explainability, drift detection and EEG signal processing.",
+      "PyTorch and TensorFlow, reinforcement learning (MC, TD, Q-Learning, DQN),Yamnet,RNNs, Transformers, LightGBM with SHAP explainability, drift detection and EEG signal processing.",
   },
   {
     number: "05",
@@ -158,7 +158,7 @@ export const PROJECTS: Project[] = [
       "Docker",
       "GROQ",
     ],
-    video: "/videos/netrag-demo.mp4",
+    video: "https://ik.imagekit.io/mariem/portfolio-videos/Demo_NetRAG.mp4",
     poster: "/videos/netrag-poster.jpg",
     href: "https://github.com/rebhimariem27-tech/NetRAG",
   },
@@ -187,7 +187,7 @@ export const PROJECTS: Project[] = [
       "TypeScript",
     ],
     href: "https://github.com/rebhimariem27-tech/RF-Exposure-Optimizer",
-    video: "videos/Demo_RF_Optimizer.mp4",
+    video: "https://ik.imagekit.io/mariem/portfolio-videos/Demo_RF_Optimizer%20(1).mp4",
     poster: "videos/Demo_RF_Optimizer_poster.jpg",
   },
   {
@@ -241,7 +241,8 @@ export const PROJECTS: Project[] = [
       "Azure App Service",
       "pytest",
     ],
-    video: "/videos/DEMO_FinPridict (online-video-cutter.com) (1).mp4",
+    video:
+      "https://ik.imagekit.io/mariem/portfolio-videos/DEMO_FinPridict%20(online-video-cutter.com)%20(1).mp4",
     href: "https://github.com/rebhimariem27-tech/Pr-diction-de-Pr-ts",
   },
   {
@@ -263,7 +264,7 @@ export const PROJECTS: Project[] = [
     ],
     stack: ["OpenCV", "Dlib", "ResNet", "AWS", "PyQt6", "Cryptography"],
     href: "https://github.com/rebhimariem27-tech/Multi-Factor-Authentication-Based-on-Facial-Rotation-for-Secure-Cloud-Data-Access",
-    video: "/videos/Demo_PFA2.mp4",
+    video: "https://ik.imagekit.io/mariem/portfolio-videos/Demo_PFA2.mp4?tr=f-mp4,vc-h264,ac-aac",
   },
   {
     number: "06",
