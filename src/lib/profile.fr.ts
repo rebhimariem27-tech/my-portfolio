@@ -197,6 +197,12 @@ export const EDUCATION: TimelineEntry[] = [
 
 export const EXPERIENCE: TimelineEntry[] = [
   {
+    period: "Nov – Dec 2026",
+    title: "Stagiaire en AI & traitement de Signal",
+    place: "dB.Sense · Tunis",
+    current: true,
+  },
+  {
     period: "Juin – août 2026",
     title: "Stagiaire IA & Réseaux",
     place: "Huawei Technologies · Tunis",
